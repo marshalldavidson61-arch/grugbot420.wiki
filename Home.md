@@ -1,4 +1,4 @@
-"Aint no textbook wrote this code. its field borne root soul mode" - Inner Eye Group
+"Aint no textbook wrote this code. It's field borne root soul mode" - Inner Eye Group
 
 GrugBot was not born from textbooks. It was not assembled by copying accepted patterns out of machine learning literature and dressing them up in cave language. It emerged from direct contact with signal, structure, failure, and recurrence. It was built the hard way: by watching what latches, what routes, what decays, what consolidates, and what survives contact with reality.
 
